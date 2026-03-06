@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Practica1_Ejecutable.unity
     guid: d2656cebfef8ce54196276d132baaac6
+  - enabled: 1
+    path: Assets/Versiones/Actividad2 - PatrolSpawner.unity
+    guid: f85f79bcba212034587519753a4ba865
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
